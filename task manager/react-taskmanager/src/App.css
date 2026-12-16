@@ -1,0 +1,187 @@
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #333;
+}
+
+#root {
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+/* ===== DASHBOARD CARD ===== */
+#root > div,
+.container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    color: #5145cd;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #374151;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* ===== TABLE ===== */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+}
+
+thead {
+    background: #5145cd;
+}
+
+th {
+    background: #5145cd;
+    color: white;
+    padding: 17px 12px;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 17px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+    text-align: center;
+}
+
+tbody tr:hover {
+    background: #f3f0ff;
+}
+
+/* ===== ALL BUTTONS ===== */
+button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #5145cd;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* ADD TASK */
+.add-button {
+    background: #5145cd !important;
+    color: white !important;
+    margin-top: 15px;
+}
+
+/* DELETE */
+.delete-button {
+    background: #ef4444 !important;
+    color: white !important;
+}
+
+/* EDIT */
+.edit-button {
+    background: #2563eb !important;
+    color: white !important;
+}
+
+/* CANCEL */
+.cancel-button {
+    background: #64748b !important;
+    color: white !important;
+}
+
+/* ===== FORM ===== */
+.basic-form {
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 30px;
+    background: #f8f9ff;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.basic-form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 600;
+}
+
+.basic-form input,
+.basic-form textarea,
+.basic-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.basic-form input:focus,
+.basic-form textarea:focus,
+.basic-form select:focus {
+    border-color: #5145cd;
+    box-shadow: 0 0 5px rgba(81,69,205,0.2);
+}
+
+.basic-form button {
+    margin-top: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    #root {
+        padding: 10px;
+    }
+
+    #root > div,
+    .container {
+        padding: 18px 12px;
+        margin: 15px auto;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    table {
+        min-width: 850px;
+    }
+}
